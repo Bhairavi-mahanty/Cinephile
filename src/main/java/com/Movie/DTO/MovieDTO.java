@@ -19,6 +19,16 @@ public class MovieDTO {
     @JsonProperty("Poster")
     private String posterUrl;
 
+    @JsonProperty("Director")
+    private String director;
+
+    @JsonProperty("Actors")
+    private String actors;
+
+    @JsonProperty("Language")
+    private String language;
+
+
     public String getTitle() {
         return title;
     }
@@ -50,6 +60,24 @@ public class MovieDTO {
     public void setPosterUrl(String posterUrl) {
         this.posterUrl = posterUrl;
     }
+    public String getDirector() {
+        return director;
+    }
+    public void setDirector(String director) {
+        this.director = director;
+    }
+    public String getActors() {
+        return actors;
+    }
+    public void setActors(String actors) {
+        this.actors = actors;
+    }
+    public String getLanguage() {
+        return language;
+    }
+    public void setLanguage(String language) {
+        this.language = language;
+    }
 
     @Override
     public String toString() {
@@ -58,6 +86,8 @@ public class MovieDTO {
                 ", year='" + year + '\'' +
                 ", imdbId='" + imdbId + '\'' +
                 ", posterUrl='" + posterUrl + '\'' +
+                ", director='" + director + '\'' +
+                ", actors='" + actors + '\'' +
                 '}';
     }
 }
